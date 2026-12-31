@@ -1,0 +1,4 @@
+call_failure,complains,subscription_length,charge_amount,seconds_of_use,frequency_of_use,frequency_of_sms,distinct_called_numbers,age_group,tariff_plan,status,customer_value
+6,0,35,2,4320,68,16,21,3,1,1,305.4
+2,1,24,0,290,7,1,4,2,1,2,17.1
+1,0,40,1,800,28,4,12,4,2,1,83.6
