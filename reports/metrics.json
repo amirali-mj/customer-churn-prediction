@@ -1,0 +1,33 @@
+{
+  "winner": {
+    "model": "LightGBM",
+    "stage": "base",
+    "ap": 0.9471751554782646,
+    "sd": 0.014569277536888204,
+    "params": {}
+  },
+  "train_rows": 2521,
+  "test_rows": 629,
+  "train_positives": 397,
+  "test_positives": 98,
+  "threshold": 0.06042380900045773,
+  "without_status_and_value_ap": 0.9288348970294908,
+  "test": {
+    "average_precision": 0.9806259320161425,
+    "roc_auc": 0.9957627118644069,
+    "brier": 0.015212973774217755,
+    "precision": 0.8392857142857143,
+    "recall": 0.9591836734693877,
+    "f1": 0.8952380952380953,
+    "f2": 0.9325396825396826,
+    "tn": 513,
+    "fp": 18,
+    "fn": 4,
+    "tp": 94,
+    "contacts": 62,
+    "hits": 62,
+    "precision_at_10": 1.0,
+    "recall_at_10": 0.6326530612244898,
+    "lift_at_10": 6.418367346938775
+  }
+}

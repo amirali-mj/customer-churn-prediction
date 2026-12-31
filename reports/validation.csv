@@ -1,0 +1,27 @@
+model,stage,ap,sd,params
+Prior,base,0.1574722,0.0014538,{}
+Logistic regression,base,0.7487817,0.0285171,{}
+Random forest,base,0.9362162,0.0211249,{}
+XGBoost,base,0.9293517,0.0108382,{}
+LightGBM,base,0.9471752,0.0145693,{}
+CatBoost,base,0.9117361,0.0151338,{}
+LightGBM,search,0.9392845,0.0122013,"{'max_depth': 5, 'learning_rate': 0.17192621102389685}"
+LightGBM,search,0.9404247,0.0218811,"{'max_depth': 7, 'learning_rate': 0.08418729173288392}"
+LightGBM,search,0.8826238,0.0204042,"{'max_depth': 3, 'learning_rate': 0.03430378980037756}"
+LightGBM,search,0.9306299,0.0178407,"{'max_depth': 3, 'learning_rate': 0.14483707018736752}"
+LightGBM,search,0.9433907,0.0157902,"{'max_depth': 8, 'learning_rate': 0.06529097394299278}"
+LightGBM,search,0.9400524,0.0156023,"{'max_depth': 8, 'learning_rate': 0.043476397841717584}"
+LightGBM,search,0.9416866,0.0140049,"{'max_depth': 6, 'learning_rate': 0.06756452436754218}"
+LightGBM,search,0.9426255,0.0191462,"{'max_depth': 8, 'learning_rate': 0.07106096498134182}"
+LightGBM,search,0.9077807,0.0164809,"{'max_depth': 5, 'learning_rate': 0.025632080252828215}"
+LightGBM,search,0.9377164,0.0194394,"{'max_depth': 6, 'learning_rate': 0.10280267130864895}"
+Random forest,search,0.9028698,0.0217668,"{'max_depth': 10, 'min_samples_leaf': 8}"
+Random forest,search,0.9246545,0.0162573,"{'max_depth': 16, 'min_samples_leaf': 5}"
+Random forest,search,0.9075428,0.0216299,"{'max_depth': 7, 'min_samples_leaf': 2}"
+Random forest,search,0.8502243,0.0336500,"{'max_depth': 5, 'min_samples_leaf': 7}"
+Random forest,search,0.9296913,0.0118852,"{'max_depth': 19, 'min_samples_leaf': 4}"
+Random forest,search,0.9352967,0.0158143,"{'max_depth': 20, 'min_samples_leaf': 2}"
+Random forest,search,0.9361279,0.0210487,"{'max_depth': 20, 'min_samples_leaf': 1}"
+Random forest,search,0.9382827,0.0196681,"{'max_depth': 14, 'min_samples_leaf': 1}"
+Random forest,search,0.9283215,0.0126729,"{'max_depth': 13, 'min_samples_leaf': 4}"
+Random forest,search,0.9382308,0.0197854,"{'max_depth': 13, 'min_samples_leaf': 1}"
